@@ -4,7 +4,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <style>
-:root{--bx:#642B3B;--br:#654536;--be:#E9DCCD;--cr:#F8F3EC;--tx:#654536;--ln:#D3C2AE}
+:root{--bx:#410310;--br:#654536;--be:#E9DCCD;--cr:#F8F3EC;--tx:#654536;--ln:#D3C2AE}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cr);color:var(--tx);font:15px/1.5 system-ui,Helvetica,Arial,sans-serif}
 header{background:var(--bx);color:#fff;display:flex;align-items:center;gap:12px;padding:8px 16px;position:sticky;top:0;z-index:5;height:54px}
@@ -84,17 +84,25 @@ table{min-width:0;font-size:9pt}td input{min-width:0;padding:2px}.tw{overflow:vi
 .ic{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:14px 16px;color:var(--br);text-decoration:none;font-size:13px}.ic b{color:var(--tx);font-size:15px;font-weight:600}
 @media(prefers-reduced-motion:reduce){aside{transition:none}}
 @media screen{
-:root{--cr:#fff;--ln:#C9C9C9}body{background:#fff}
-header{background:#fff;color:var(--bx);border-bottom:1px solid var(--ln)}#hdl{height:36px;display:block}#bg{color:var(--bx)}#st{color:var(--br)}#out{color:var(--bx);border-color:var(--ln)}
-aside{background:#FBF8F4;border-right:1px solid var(--ln)}main{border-left:0}
-h2{text-align:center;font-size:26px;margin:10px 0 2px}h2+.mu{text-align:center;margin-bottom:18px}
-h3{background:none;border-radius:0;padding:0;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;margin:32px 0 14px;display:flex;align-items:center;gap:10px}
-h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--bx);flex:none}h4{color:var(--bx);font-size:13px}
-input[type=password],input[type=text],input[type=tel],input[type=email],input[type=date],textarea{border:0;border-bottom:1px solid var(--ln);border-radius:0;background:transparent;padding:7px 2px}
-input:focus,textarea:focus{outline:0;border-bottom-color:var(--bx)}.sig{border:1px solid var(--ln);border-radius:8px}.c{padding:8px 0}
-th{background:var(--be);color:var(--bx)}.tabs{border-bottom:1px solid var(--ln)}
-.hero{background:#FBF8F4;border:1px solid var(--ln)}.hero .hl{background:none;padding:0}.vb{background:#FBF8F4;border:1px solid var(--ln)}
-#lg{background:#fff}#lgl{width:210px;align-self:center}}
+body,main,#lg{background:#FBF8F3}
+h1,h2,h3,h4{font-family:Cambria,Georgia,"Times New Roman",serif}
+header{background:#fff;color:var(--bx);border-bottom:1px solid var(--be)}#hdl{height:36px;display:block}#bg,#st{color:var(--bx)}
+aside{background:#fff;border-right:1px solid var(--be)}main{border-left:0}
+.p.on{background:#fff;border:1px solid var(--be);border-radius:12px;padding:8px 24px 24px;box-shadow:0 1px 2px rgba(65,3,16,.06)}
+h2{font-size:26px;margin:14px 0 2px}
+h3{background:none;border-radius:0;padding:0 0 6px;border-bottom:1px solid var(--be);font-size:17px;margin:28px 0 14px;text-transform:none;letter-spacing:0;display:block}h3::before{content:none}
+h4{color:var(--bx);font-size:15px}
+input[type=password],input[type=text],input[type=tel],input[type=email],input[type=date],textarea{border:1px solid var(--ln);border-radius:8px;background:#fff;padding:8px 10px}
+input:focus,textarea:focus{outline:2px solid var(--be);border-color:var(--br)}td input{border:0;border-radius:0}.sig{border:1px solid var(--ln);border-radius:8px}.f{font-weight:600}
+button{background:#fff;color:var(--bx);border-color:var(--ln);border-radius:10px;font-weight:600}
+button.p2,#nw{background:var(--bx);color:var(--be);border-color:var(--bx)}button.d{color:var(--bx);border-color:var(--bx)}.sb button.on{background:var(--bx);color:var(--be);border-color:var(--bx)}
+.ci{display:flex;align-items:center;gap:10px;border-radius:10px;background:none}.ci b{font-weight:400}.ci.on{background:var(--be);border-color:var(--be)}.ci.on b{color:var(--bx);font-weight:700}
+.av{display:inline-flex;align-items:center;justify-content:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--be);color:var(--bx);font-weight:700;font-size:11px}.ci.on .av{background:#fff}
+.tabs{background:#fff;border-bottom:1px solid var(--be)}.tabs button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;font-weight:500;color:var(--br)}.tabs button.on{color:var(--bx);font-weight:700;border-bottom-color:var(--bx)}
+.ck{justify-items:start}.c{display:inline-flex;border:1px solid var(--ln);border-radius:999px;padding:6px 14px;margin:3px 0;background:#fff}.c:has(input:checked){background:var(--be);border-color:var(--be);color:var(--bx)}
+th{background:var(--be);color:var(--bx)}
+.hero,.ic,.vb{background:#fff;border:1px solid var(--be);box-shadow:0 1px 2px rgba(65,3,16,.06)}.hero .hl{background:none;padding:0}.ic:hover{border-color:var(--br)}
+#lg>div{border-color:var(--be)}#lgl{width:210px;align-self:center}dialog{border-radius:14px}}
 </style></head><body>
 <header><button id="bg" aria-label="Liste des clients">☰</button><img id="hdl" alt="Le Spa"><span id="st"></span><button id="out" hidden>Se déconnecter</button></header>
 <div class="lay"><aside id="side"><button id="hm" data-act="home" hidden>← Retour à l’accueil</button><input type="text" id="q" placeholder="Rechercher un client"><button id="nw">Nouveau client</button><div id="list"></div></aside><div class="col"><nav id="tb" class="tabs no"></nav><main id="main"></main></div></div>
@@ -131,7 +139,7 @@ function toast(m,e){const t=$('#toast');t.textContent=m;t.className='show';clear
 const setSt=m=>$('#st').textContent=m;
 async function q(p){const r=await p;if(r.error){toast('Erreur : '+r.error.message);throw r.error}return r.data}
 async function loadList(){list=await q(db.from('laser_clients').select('id,nom,prenom,telephone').order('nom'));drawList()}
-function drawList(){const f=$('#q').value.toLowerCase();$('#list').innerHTML=list.filter(c=>((c.nom||'')+' '+(c.prenom||'')).toLowerCase().includes(f)).map(c=>`<button class="ci${C&&C.id==c.id?' on':''}" data-id="${c.id}"><b>${esc(((c.prenom||'')+' '+(c.nom||'')).trim()||'Sans nom')}</b></button>`).join('')||'<p class="mu">Aucun client trouvé.</p>'}
+function drawList(){const f=$('#q').value.toLowerCase();$('#list').innerHTML=list.filter(c=>((c.nom||'')+' '+(c.prenom||'')).toLowerCase().includes(f)).map(c=>`<button class="ci${C&&C.id==c.id?' on':''}" data-id="${c.id}"><span class="av">${esc((((c.prenom||'')[0]||'')+((c.nom||'')[0]||'')).toUpperCase()||'?')}</span><b>${esc(((c.prenom||'')+' '+(c.nom||'')).trim()||'Sans nom')}</b></button>`).join('')||'<p class="mu">Aucun client trouvé.</p>'}
 async function openC(id){await flush();C=await q(db.from('laser_clients').select('*').eq('id',id).single());C.dossier=C.dossier||{};S=await q(db.from('laser_seances').select('*').eq('client_id',id).order('numero'));S.forEach(s=>s.donnees=s.donnees||{});tab='bilan';drawList();render();$('#side').classList.remove('open')}
 async function flush(){clearTimeout(timer);if(dirty.size)await save()}
 function mark(sid){dirty.add(sid?String(sid):'c');setSt('Modifié…');clearTimeout(timer);timer=setTimeout(save,1200)}
